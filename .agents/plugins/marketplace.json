@@ -1,0 +1,17 @@
+{
+  "name": "bilab",
+  "plugins": [
+    {
+      "name": "reaction-draw",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/t-0hmura/reaction-draw.git"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
