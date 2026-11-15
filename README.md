@@ -1,0 +1,67 @@
+# BILAB Agent Skills
+
+English | [日本語](README.ja.md)
+
+Computational Biology Laboratory (BILAB; Prof. Terada), Graduate School of Agricultural and Life Sciences, The University of Tokyo
+
+A marketplace for agent skills published by BILAB members. Install a skill with the commands below.
+
+Claude Code:
+
+```bash
+claude plugin marketplace add BILAB/agent-skills
+claude plugin install <skill>@bilab
+```
+
+Codex:
+
+```bash
+codex plugin marketplace add BILAB/agent-skills
+codex plugin add <skill>@bilab
+```
+
+## Adding a skill (for members)
+
+To register your own skill, follow the steps below and open a pull request.
+
+1. Configure your skill's GitHub repository as a plugin: place the skill in `skills/<skill>/SKILL.md`, and add `.claude-plugin/plugin.json` (Claude Code) and `plugin.json` (Codex) at the root (see [reaction-draw](https://github.com/t-0hmura/reaction-draw) for an example). Validate it with `claude plugin validate .`.
+2. Fork this repository and create a branch:
+
+   ```bash
+   gh repo fork BILAB/agent-skills --clone
+   cd agent-skills
+   git switch -c add-<skill>
+   ```
+
+3. Add your skill to the `plugins` list in both catalogs:
+
+   `.claude-plugin/marketplace.json` (Claude Code):
+
+   ```json
+   {
+     "name": "<skill>",
+     "source": {"source": "github", "repo": "<owner>/<repo>"},
+     "description": "<what the skill does, in one sentence>"
+   }
+   ```
+
+   `.agents/plugins/marketplace.json` (Codex):
+
+   ```json
+   {
+     "name": "<skill>",
+     "source": {"source": "url", "url": "https://github.com/<owner>/<repo>.git"},
+     "policy": {"installation": "AVAILABLE", "authentication": "ON_INSTALL"},
+     "category": "Productivity"
+   }
+   ```
+
+4. Commit, push, and open a pull request:
+
+   ```bash
+   git commit -am "Add <skill>"
+   git push -u origin add-<skill>
+   gh pr create --repo BILAB/agent-skills --fill
+   ```
+
+Once the pull request is merged, the skill can be installed as `<skill>@bilab`.
