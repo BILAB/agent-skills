@@ -12,6 +12,14 @@
         "repo": "t-0hmura/reaction-draw"
       },
       "description": "A skill plugin that lets AI agents draw chemical structures and reaction mechanisms with curved arrows. From a description of an organic reaction, a textbook reaction name, a hand-drawn image or a paper, the agent makes the figure as PNG, SVG and CDXML files."
+    },
+    {
+      "name": "peer-review",
+      "source": {
+        "source": "github",
+        "repo": "t-0hmura/peer-review"
+      },
+      "description": "A skill plugin that lets AI agents run the peer review of a manuscript. The findings of independent reviewers from different model families are checked against the manuscript, false positives are removed, and an editor decides by fixed criteria. A revision round checks only whether the previous required items were resolved."
     }
   ]
 }
