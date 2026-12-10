@@ -22,7 +22,7 @@ codex plugin add <skill>@bilab
 
 ## skillの一覧
 
-コマンドの `<skill>` には表の1列目の名前を入れます。
+現在、利用できるAI agent用のskillsは以下の通りです。
 
 | skill | 内容 |
 | --- | --- |

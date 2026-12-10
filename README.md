@@ -22,7 +22,7 @@ codex plugin add <skill>@bilab
 
 ## Skills
 
-Use the name in the first column as `<skill>`.
+The following skills for AI agents are currently available.
 
 | Skill | What it does |
 | --- | --- |
