@@ -2,9 +2,7 @@
 
 English | [日本語](README.ja.md)
 
-Computational Biology Laboratory (BILAB; Prof. Terada), Graduate School of Agricultural and Life Sciences, The University of Tokyo
-
-A marketplace for agent skills published by BILAB members. Install a skill with the commands below.
+A marketplace for agent skills published by members of the Computational Biology Laboratory (BILAB; Prof. Terada), Graduate School of Agricultural and Life Sciences, The University of Tokyo. Install a skill with the commands below.
 
 Claude Code:
 
@@ -24,11 +22,11 @@ codex plugin add <skill>@bilab
 
 The following skills for AI agents are currently available.
 
-| Skill | What it does |
+| Skill | Objective |
 | --- | --- |
-| [reaction-draw](https://github.com/t-0hmura/reaction-draw) | Draws chemical structures and reaction mechanisms with curved arrows, as PNG, SVG and CDXML files |
-| [peer-review](https://github.com/t-0hmura/peer-review) | Runs a peer review simulation of a manuscript with independent reviewer models and an editor |
-| [md-flow](https://github.com/BILAB/md-flow) | Runs AMBER force-field molecular dynamics of enzyme–substrate complexes, with trajectory analysis, MM/PBSA, snapshot sampling and reports |
+| [reaction-draw](https://github.com/t-0hmura/reaction-draw) | Draw chemical structures and reaction mechanisms with curved arrows, as PNG, SVG and CDXML files |
+| [peer-review](https://github.com/t-0hmura/peer-review) | Run a peer review simulation of a manuscript with independent reviewer models and an editor |
+| [md-flow](https://github.com/BILAB/md-flow) | Run AMBER force-field molecular dynamics of enzyme–substrate complexes, with trajectory analysis, MM/PBSA, snapshot sampling and reports |
 
 ## Adding a skill (for members)
 

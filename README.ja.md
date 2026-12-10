@@ -2,9 +2,7 @@
 
 [English](README.md) | 日本語
 
-BILAB / 東京大学大学院 農学生命科学研究科 生物情報工学研究室（寺田研究室）
-
-このリポジトリは、生物情報工学研究室のメンバーが公開したskillsを一括管理するmarketplaceです。以下のコマンドでmarketplaceを追加し、各skillをインストールできます。
+このリポジトリは、BILAB / 東京大学大学院 農学生命科学研究科 生物情報工学研究室（寺田研究室）のメンバーが公開したskillsを一括管理するmarketplaceです。以下のコマンドでmarketplaceを追加し、各skillをインストールできます。
 
 Claude Code:
 
@@ -24,7 +22,7 @@ codex plugin add <skill>@bilab
 
 現在、利用できるAI agent用のskillsは以下の通りです。
 
-| skill | 内容 |
+| skill | 目的 |
 | --- | --- |
 | [reaction-draw](https://github.com/t-0hmura/reaction-draw) | 化学構造式と巻矢印つきの反応機構の作図（PNG、SVG、CDXML形式） |
 | [peer-review](https://github.com/t-0hmura/peer-review) | 独立した査読役のモデルとeditorによる論文原稿の査読シミュレーション |
