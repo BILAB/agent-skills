@@ -20,6 +20,14 @@
         "repo": "t-0hmura/peer-review"
       },
       "description": "A skill plugin that lets AI agents run a peer review simulation of a manuscript. The findings of independent reviewers from different model families are checked against the manuscript, false positives are removed, and an editor decides by fixed criteria. A revision round checks only whether the previous required items were resolved."
+    },
+    {
+      "name": "md-flow",
+      "source": {
+        "source": "github",
+        "repo": "BILAB/md-flow"
+      },
+      "description": "A skill plugin that lets AI agents run AMBER force-field molecular dynamics of enzyme–substrate complexes with pmemd, sander or OpenMM. From a structure and one YAML file, the agent builds the system, runs the staged MD and MM/PBSA, analyzes the trajectories, samples snapshots and writes a report."
     }
   ]
 }
