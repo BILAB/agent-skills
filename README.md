@@ -20,6 +20,16 @@ codex plugin marketplace add BILAB/agent-skills
 codex plugin add <skill>@bilab
 ```
 
+## Skills
+
+Use the name in the first column as `<skill>`.
+
+| Skill | What it does |
+| --- | --- |
+| [reaction-draw](https://github.com/t-0hmura/reaction-draw) | Draws chemical structures and reaction mechanisms with curved arrows, as PNG, SVG and CDXML files |
+| [peer-review](https://github.com/t-0hmura/peer-review) | Runs a peer review simulation of a manuscript with independent reviewer models and an editor |
+| [md-flow](https://github.com/BILAB/md-flow) | Runs AMBER force-field molecular dynamics of enzyme–substrate complexes, with trajectory analysis, MM/PBSA, snapshot sampling and reports |
+
 ## Adding a skill (for members)
 
 To register your own skill, follow the steps below and open a pull request (or ask an AI agent to do it).
@@ -55,6 +65,8 @@ To register your own skill, follow the steps below and open a pull request (or a
      "category": "Productivity"
    }
    ```
+
+   Also add a row for your skill to the table under "Skills" in `README.md` and `README.ja.md`.
 
 4. Commit, push, and open a pull request:
 

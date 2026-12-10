@@ -20,6 +20,16 @@ codex plugin marketplace add BILAB/agent-skills
 codex plugin add <skill>@bilab
 ```
 
+## skillの一覧
+
+コマンドの `<skill>` には表の1列目の名前を入れます。
+
+| skill | 内容 |
+| --- | --- |
+| [reaction-draw](https://github.com/t-0hmura/reaction-draw) | 化学構造式と巻矢印つきの反応機構の作図（PNG、SVG、CDXML形式） |
+| [peer-review](https://github.com/t-0hmura/peer-review) | 独立した査読役のモデルとeditorによる論文原稿の査読シミュレーション |
+| [md-flow](https://github.com/BILAB/md-flow) | 酵素–基質複合体のAMBER力場の分子動力学計算と、トラジェクトリ解析、MM/PBSA、スナップショット採取、報告書の作成 |
+
 ## skillの追加方法（メンバー向け）
 
 メンバーが自作のskillを登録する場合は、以下の手順でPull Requestを送ってください（とAIに依頼してください）。
@@ -55,6 +65,8 @@ codex plugin add <skill>@bilab
      "category": "Productivity"
    }
    ```
+
+   あわせて、`README.md` と `README.ja.md` の「skillの一覧」の表に、自分のskillの行を追加します。
 
 4. 変更をcommit・pushし、Pull Requestを作成します。
 
