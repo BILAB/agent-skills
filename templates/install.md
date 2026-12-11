@@ -1,4 +1,4 @@
-<!-- Template for docs/install.md of a skill repository. Replace owner/repo, skill-name, marketplace (the "name" in .claude-plugin/marketplace.json) and the [bracketed] text, then delete this comment. -->
+<!-- Template for docs/install.md of a skill repository. Replace owner/repo, skill-name, marketplace (the "name" in .claude-plugin/marketplace.json) and the text in [brackets], then delete this comment. -->
 
 # Installation
 
@@ -81,4 +81,4 @@ git -C ~/repo pull
 
 ## Requirements
 
-[The programs and Python packages the skill needs, with the versions it was checked with.]
+[The programs and Python packages the skill needs, and the versions used in testing.]

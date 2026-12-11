@@ -1,4 +1,4 @@
-<!-- Template for the README.md at the root of a skill repository. Replace owner/repo, skill-name, X.Y.Z and every [bracketed] text, then delete this comment. -->
+<!-- Template for the README.md at the root of a skill repository. Replace owner/repo, skill-name, X.Y.Z and the text in [brackets], then delete this comment. -->
 
 # `skill-name` skill vX.Y.Z
 

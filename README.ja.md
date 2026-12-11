@@ -32,7 +32,7 @@ codex plugin add <skill>@bilab
 
 メンバーが自作のskillを登録する場合は、以下の手順でPull Requestを送ってください（とAIに依頼してください）。
 
-1. 自分のGitHubリポジトリをplugin形式にします。skillを `skills/<skill>/SKILL.md` に配置し、リポジトリ直下に `.claude-plugin/plugin.json`（Claude Code用）と `plugin.json`（Codex用）を追加します（構成例: [reaction-draw](https://github.com/t-0hmura/reaction-draw)）。作成後、`claude plugin validate .` で形式を検証できます。
+1. 自分のGitHubリポジトリをplugin形式にします。skillを `skills/<skill>/SKILL.md` に配置し、リポジトリ直下に `.claude-plugin/plugin.json`（Claude Code用）と `plugin.json`（Codex用）を追加します（構成例: [reaction-draw](https://github.com/t-0hmura/reaction-draw)）。作成後、`claude plugin validate .` で形式を検証できます。`SKILL.md`、`README.md`、`docs/install.md` のテンプレートは [templates/](templates/) にあります。
 2. このリポジトリをforkし、作業用branchを作成します。
 
    ```bash

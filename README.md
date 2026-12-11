@@ -32,7 +32,7 @@ The following skills for AI agents are currently available.
 
 To register your own skill, follow the steps below and open a pull request (or ask an AI agent to do it).
 
-1. Configure your skill's GitHub repository as a plugin: place the skill in `skills/<skill>/SKILL.md`, and add `.claude-plugin/plugin.json` (Claude Code) and `plugin.json` (Codex) at the root (see [reaction-draw](https://github.com/t-0hmura/reaction-draw) for an example). Validate it with `claude plugin validate .`.
+1. Configure your skill's GitHub repository as a plugin: place the skill in `skills/<skill>/SKILL.md`, and add `.claude-plugin/plugin.json` (Claude Code) and `plugin.json` (Codex) at the root (see [reaction-draw](https://github.com/t-0hmura/reaction-draw) for an example). Validate it with `claude plugin validate .`. Templates for `SKILL.md`, `README.md` and `docs/install.md` are in [templates/](templates/).
 2. Fork this repository and create a branch:
 
    ```bash

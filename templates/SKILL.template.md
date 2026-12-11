@@ -3,7 +3,7 @@ name: skill-name
 description: What the skill does and when to use it, in one to three sentences. The agent reads this text to decide whether to load the skill.
 ---
 
-<!-- Template for skills/skill-name/SKILL.md. The name is lowercase letters, numbers and hyphens, and matches the folder name. Replace the [bracketed] text, keep the file under 500 lines, then delete this comment. -->
+<!-- Template for skills/skill-name/SKILL.md. The name uses only lowercase letters, numbers and hyphens, and matches the folder name. Replace the text in [brackets], keep the file under 500 lines, then delete this comment. -->
 
 # [Title of the skill]
 
@@ -18,7 +18,7 @@ description: What the skill does and when to use it, in one to three sentences. 
 
 ## Rules
 
-- [A constraint the agent must keep, with its reason.]
+- [A constraint the agent must follow, with its reason.]
 
 ## References
 
